@@ -1,0 +1,85 @@
+MEDICAL REPORT ANALYZER - APP KAISE CHALAYEIN (3 STEPS)
+========================================================
+
+Frontend Vercel par deployed hai. Backend (FastAPI) laptop par chalta hai
+aur Cloudflare Tunnel se internet par aata hai.
+Har baar app chalane ke liye ye 3 steps, isi order mein.
+
+Pehli baar ka setup (sirf ek baar)
+----------------------------------
+1. Python 3.10 se 3.12 install karo (3.14 mat lena, faiss ka issue aa sakta hai).
+2. backend folder mein:
+     python -m venv venv
+     venv\Scripts\activate
+     pip install -r requirements.txt
+3. backend\.env file banao (ye file GitHub par kabhi push mat karna):
+     GEMINI_API_KEY=apni_key_yahan
+     GEMINI_MODEL=gemini-3.5-flash-lite
+4. FAISS index banao (ek baar):
+     python -m app.embed_index
+5. cloudflared.exe ko backend folder mein rakho
+   (download: https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe
+    aur naam badal ke cloudflared.exe kar do).
+   Ye file GitHub par push mat karna (.gitignore mein cloudflared*.exe likho).
+
+
+STEP 1: SERVER ON KARO (Terminal 1)
+-----------------------------------
+  cd C:\Users\KUNAL\Downloads\medical-report-analyzer\backend
+  venv\Scripts\activate
+  python -m uvicorn app.main:app --port 8000
+
+"Application startup complete" aur "Server ready" dikhe, tab aage badho.
+Ye terminal band mat karna.
+
+
+STEP 2: CLOUDFLARE TUNNEL ON KARO (naya Terminal 2)
+---------------------------------------------------
+  cd C:\Users\KUNAL\Downloads\medical-report-analyzer\backend
+  .\cloudflared.exe tunnel --url http://localhost:8000
+
+Box mein ek URL aayega, jaise:
+  https://kuch-naam.trycloudflare.com
+Use copy kar lo.
+
+Check: us URL ke aage /health lagake browser mein kholo.
+  "status":"ok" aana chahiye.
+Ye terminal bhi band mat karna.
+
+
+STEP 3: VERCEL MEIN NAYA URL DAALO AUR REDEPLOY KARO
+----------------------------------------------------
+1. vercel.com par apna project kholo.
+2. Settings -> Environment Variables.
+3. VITE_API_URL ke saamne Edit dabao, Step 2 wala URL paste karo
+   (bina last "/" ke), Save karo.
+4. Deployments tab -> sabse upar wali deployment ke teen dots (...)
+   -> Redeploy -> confirm.
+5. 1-2 minute baad "Ready" dikhe, to Vercel ka link kholo aur test karo
+   (backend\data\sample_reports\sample_report_2.pdf upload karke).
+
+
+DHYAN RAKHO
+-----------
+- Tunnel har baar naya URL deta hai, isliye Step 3 har baar karna padta hai.
+- Server aur tunnel dono terminals chalte rehne chahiye, laptop on aur
+  internet on.
+- Backend mein CORS ke liye Vercel allowed hona chahiye
+  (main.py mein allow_origin_regex=r"https://.*\.vercel\.app").
+
+
+PROBLEM AAYE TO
+---------------
+- "Failed to fetch" / "Backend se connect nahi hua":
+    server chal raha hai? tunnel chal raha hai? Vercel mein naya URL save
+    karke Redeploy poora hua?
+- Browser console mein CORS error:
+    main.py purana hai ya backend restart nahi kiya.
+- "cloudflared is not recognized":
+    .\cloudflared.exe likho aur backend folder ke andar se chalao.
+- "No module named faiss":
+    venv\Scripts\activate karna bhool gaye.
+- 502 error tunnel URL par:
+    Step 1 wala backend band hai, use chalao.
+
+Educational only, consult a doctor. Synthetic sample data only.
