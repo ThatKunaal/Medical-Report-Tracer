@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1048 >>
+stream
+BT
+/F1 9 Tf
+13 TL
+50 800 Td
+(SAMPLE DIAGNOSTICS LAB) Tj T*
+(*** SYNTHETIC SAMPLE REPORT - NOT A REAL PATIENT ***) Tj T*
+() Tj T*
+(Patient Name : Sample Patient A) Tj T*
+(Age / Sex    : 29 / Female) Tj T*
+(Report Date  : 2026-01-10) Tj T*
+(----------------------------------------------------------------------) Tj T*
+(TEST NAME                 RESULT    UNIT        REFERENCE RANGE) Tj T*
+(----------------------------------------------------------------------) Tj T*
+() Tj T*
+(COMPLETE BLOOD COUNT) Tj T*
+(Hemoglobin                9.8       g/dL        12.0 - 15.5) Tj T*
+(RBC Count                 3.7       10^6/uL     4.0 - 5.2) Tj T*
+(Hematocrit                30.1      %           36.0 - 46.0) Tj T*
+(WBC Count                 7.2       10^3/uL     4.0 - 11.0) Tj T*
+(Platelets                 265       10^3/uL     150 - 400) Tj T*
+() Tj T*
+(IRON STUDIES) Tj T*
+(Ferritin                  8         ng/mL       15 - 150) Tj T*
+() Tj T*
+(----------------------------------------------------------------------) Tj T*
+(End of report) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001341 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1409
+%%EOF

@@ -1,0 +1,92 @@
+[
+  {
+    "term": "Hemoglobin",
+    "value": 9.8,
+    "unit": "g/dL",
+    "reference_range": "12.0 - 15.5",
+    "status": "low",
+    "explanation": "A hemoglobin test measures the levels of hemoglobin, which is an iron-rich protein in your red blood cells that carries oxygen from your lungs to the rest of your body. Your value on the report is 9.8 g/dL, which is below the reference range of 12.0 - 15.5. A doctor can explain what this means for you.",
+    "citation_url": "https://medlineplus.gov/lab-tests/hemoglobin-test/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  },
+  {
+    "term": "RBC Count",
+    "value": 3.7,
+    "unit": "10^6/uL",
+    "reference_range": "4.0 - 5.2",
+    "status": "low",
+    "explanation": "A red blood cell count measures the number of red blood cells, also known as erythrocytes, in your blood. These cells contain a special protein that carries oxygen from your lungs to every cell in your body. Your report shows that your red blood cell count value is below the reference range. A doctor can explain what this means for you.",
+    "citation_url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  },
+  {
+    "term": "Hematocrit",
+    "value": 30.1,
+    "unit": "%",
+    "reference_range": "36.0 - 46.0",
+    "status": "low",
+    "explanation": "Hematocrit is a blood test that measures the percentage of your blood that is made up of red blood cells. Red blood cells carry oxygen from your lungs to the rest of your body. Your report shows that your hematocrit value is below the reference range. A doctor can explain what this means for you.",
+    "citation_url": "https://medlineplus.gov/lab-tests/hematocrit-test/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/hematocrit-test/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  },
+  {
+    "term": "WBC Count",
+    "value": 7.2,
+    "unit": "10^3/uL",
+    "reference_range": "4.0 - 11.0",
+    "status": "normal",
+    "explanation": "A white blood count measures the number of white blood cells in your body. White blood cells are cells that help your body fight infections and other diseases. Your report shows a value of 7.2 10^3/uL. This value is within the reference range printed on the report.",
+    "citation_url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  },
+  {
+    "term": "Platelets",
+    "value": 265.0,
+    "unit": "10^3/uL",
+    "reference_range": "150 - 400",
+    "status": "normal",
+    "explanation": "Platelets are small blood cells that are essential for blood clotting to stop bleeding. A platelet count test measures the number of these cells in your blood. Your report shows a value of 265.0 10^3/uL, which is within the reference range of 150 to 400.",
+    "citation_url": "https://medlineplus.gov/lab-tests/platelet-tests/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/platelet-tests/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  },
+  {
+    "term": "Ferritin",
+    "value": 8.0,
+    "unit": "ng/mL",
+    "reference_range": "15 - 150",
+    "status": "low",
+    "explanation": "A ferritin blood test measures the level of ferritin in your blood, which is a protein that binds to iron and stores it in your body. Your value on the report is below the reference range. A doctor can explain what this means for you.",
+    "citation_url": "https://medlineplus.gov/lab-tests/ferritin-blood-test/",
+    "citations": [
+      "https://medlineplus.gov/lab-tests/ferritin-blood-test/"
+    ],
+    "safety_passed": true,
+    "safety_issues": [],
+    "disclaimer": "Educational only, consult a doctor."
+  }
+]

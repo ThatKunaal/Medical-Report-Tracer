@@ -1,0 +1,20 @@
+# Python / Backend
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+backend/data/index/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log

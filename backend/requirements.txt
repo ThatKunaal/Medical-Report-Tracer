@@ -1,0 +1,23 @@
+# Embeddings
+sentence-transformers
+
+# Vector store
+faiss-cpu
+
+# LLM (Gemini)
+google-genai
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Data collection
+requests
+beautifulsoup4
+
+# PDF reading
+pdfplumber
+
+# .env file padhne ke liye
+python-dotenv
